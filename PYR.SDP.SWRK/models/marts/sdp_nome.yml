@@ -1,0 +1,45 @@
+version: 2
+models:
+  - name: sdp_nome
+    config:
+      contract:
+        enforced: true
+
+    columns:
+      - name: nome_path
+        description: 'Unique Nome Path identifier'
+        data_type: varchar
+        constraints:
+          - type: not_null
+        tests:
+          - not_null
+
+      - name: nome_scd_id
+        data_type: varchar
+        description: "Unique record identifier"
+        constraints:
+          - type: not_null
+          - type: primary_key
+            name: pk_sdp_nome
+        tests:
+          - not_null
+          - unique
+                    
+      - name: nome_name
+        description: 'Nome Name'
+        data_type: varchar
+      - name: capital
+        description: 'Capital'
+        data_type: varchar
+      - name: row_valid_from
+        data_type: timestamp
+      - name: row_valid_to
+        data_type: timestamp
+      - name: row_scd_id
+        data_type: varchar
+      - name: row_updated_at
+        data_type: timestamp
+      - name: row_processed_at
+        data_type: timestamp
+      - name: row_deleted_at
+        data_type: timestamp

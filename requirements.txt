@@ -1,0 +1,7 @@
+dbt-core~=1.10.19
+dbt-duckdb
+duckdb==2.0.1          # the version data/initial was written with; a file opens only with the same or a newer DuckDB
+sqlfluff
+pre-commit
+pandas
+ipykernel

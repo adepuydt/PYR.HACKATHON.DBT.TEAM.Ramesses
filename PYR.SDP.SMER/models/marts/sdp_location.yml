@@ -1,0 +1,102 @@
+version: 2
+models:
+  - name: sdp_location
+    config:
+      contract:
+        enforced: true
+
+    columns:
+      - name: location_key
+        description: 'Unique Location identifier'
+        data_type: varchar
+        constraints:
+          - type: not_null
+        tests:
+          - not_null
+
+      - name: scd_id
+        data_type: varchar
+        description: "Unique record identifier"
+        constraints:
+          - type: not_null
+          - type: primary_key
+            name: pk_sdp_location
+        tests:
+          - not_null
+          - unique
+                    
+      - name: location_name
+        description: 'Location Name'
+        data_type: varchar
+      - name: location_description
+        description: 'Location Description'
+        data_type: varchar
+      - name: location_code
+        description: 'Location Code'
+        data_type: varchar
+      - name: location_type
+        description: 'Location Type'
+        data_type: varchar
+      - name: location_system_path
+        description: 'Location System Path'
+        data_type: varchar
+      - name: depth
+        description: 'Depth'
+        data_type: integer
+      - name: parent_location_id
+        description: 'Parent Location Id'
+        data_type: varchar
+      - name: pharaoh_id
+        description: 'Pharaoh Id'
+        data_type: varchar
+      - name: owner_type
+        description: 'Owner Type'
+        data_type: varchar
+      - name: royal_person_id
+        description: 'Royal Person Id'
+        data_type: varchar
+      - name: base_cubits
+        description: 'Base Cubits'
+        data_type: varchar
+      - name: height_cubits
+        description: 'Height Cubits'
+        data_type: varchar
+      - name: planned_courses
+        description: 'Planned Courses'
+        data_type: varchar
+      - name: planned_blocks
+        description: 'Planned Blocks'
+        data_type: varchar
+      - name: status
+        description: 'Status'
+        data_type: varchar
+      - name: chamber_type
+        description: 'Chamber Type'
+        data_type: varchar
+      - name: is_secret_ind
+        description: 'Is Secret Indicator'
+        data_type: varchar
+      - name: entrance_location
+        description: 'Entrance Location'
+        data_type: varchar
+      - name: is_deleted_ind
+        description: 'Is Deleted Indicator'
+        data_type: varchar
+      - name: date_created
+        description: 'Date Created'
+        data_type: timestamp
+      - name: date_modified
+        description: 'Date Modified'
+        data_type: timestamp
+      - name: row_valid_from
+        data_type: timestamp
+      - name: row_valid_to
+        data_type: timestamp
+      - name: row_scd_id
+        data_type: varchar
+      - name: row_updated_at
+        data_type: timestamp
+      - name: row_processed_at
+        data_type: timestamp
+      - name: row_deleted_at
+        data_type: timestamp

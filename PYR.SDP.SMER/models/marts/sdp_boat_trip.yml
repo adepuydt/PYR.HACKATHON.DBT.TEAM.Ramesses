@@ -1,0 +1,78 @@
+version: 2
+models:
+  - name: sdp_boat_trip
+    config:
+      contract:
+        enforced: true
+
+    columns:
+      - name: boat_trip_key
+        description: 'Unique Boat Trip identifier'
+        data_type: varchar
+        constraints:
+          - type: not_null
+        tests:
+          - not_null
+
+      - name: scd_id
+        data_type: varchar
+        description: "Unique record identifier"
+        constraints:
+          - type: not_null
+          - type: primary_key
+            name: pk_sdp_boat_trip
+        tests:
+          - not_null
+          - unique
+                    
+      - name: ledger_ref
+        description: 'Ledger Ref'
+        data_type: varchar
+      - name: boat_id
+        description: 'Boat Id'
+        data_type: varchar
+      - name: division_code
+        description: 'Division Code'
+        data_type: varchar
+      - name: departure_harbour
+        description: 'Departure Harbour'
+        data_type: varchar
+      - name: arrival_harbour
+        description: 'Arrival Harbour'
+        data_type: varchar
+      - name: quarry_id
+        description: 'Quarry Id'
+        data_type: varchar
+      - name: material_code
+        description: 'Material Code'
+        data_type: varchar
+      - name: blocks_carried
+        description: 'Blocks Carried'
+        data_type: varchar
+      - name: days
+        description: 'Days'
+        data_type: varchar
+      - name: trip_on
+        description: 'Trip On'
+        data_type: varchar
+      - name: is_deleted_ind
+        description: 'Is Deleted Indicator'
+        data_type: varchar
+      - name: date_created
+        description: 'Date Created'
+        data_type: varchar
+      - name: date_modified
+        description: 'Date Modified'
+        data_type: varchar
+      - name: row_valid_from
+        data_type: timestamp
+      - name: row_valid_to
+        data_type: timestamp
+      - name: row_scd_id
+        data_type: varchar
+      - name: row_updated_at
+        data_type: timestamp
+      - name: row_processed_at
+        data_type: timestamp
+      - name: row_deleted_at
+        data_type: timestamp

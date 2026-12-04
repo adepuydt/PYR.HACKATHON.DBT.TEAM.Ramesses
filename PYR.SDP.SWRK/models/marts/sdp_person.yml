@@ -1,0 +1,51 @@
+version: 2
+models:
+  - name: sdp_person
+    config:
+      contract:
+        enforced: true
+
+    columns:
+      - name: person_code
+        description: 'Unique Person Code identifier'
+        data_type: varchar
+        constraints:
+          - type: not_null
+        tests:
+          - not_null
+
+      - name: person_scd_id
+        data_type: varchar
+        description: "Unique record identifier"
+        constraints:
+          - type: not_null
+          - type: primary_key
+            name: pk_sdp_person
+        tests:
+          - not_null
+          - unique
+                    
+      - name: name
+        description: 'Name'
+        data_type: varchar
+      - name: father_name
+        description: 'Father Name'
+        data_type: varchar
+      - name: birth_year_bc
+        description: 'Birth Year Bc'
+        data_type: varchar
+      - name: home_nome_code
+        description: 'Home Nome Code'
+        data_type: varchar
+      - name: row_valid_from
+        data_type: timestamp
+      - name: row_valid_to
+        data_type: timestamp
+      - name: row_scd_id
+        data_type: varchar
+      - name: row_updated_at
+        data_type: timestamp
+      - name: row_processed_at
+        data_type: timestamp
+      - name: row_deleted_at
+        data_type: timestamp

@@ -1,0 +1,2 @@
+packages:
+  - local: ../packages/umicore_utils_mock

@@ -1,0 +1,72 @@
+version: 2
+models:
+  - name: sdp_exinj02_injury_register
+    config:
+      contract:
+        enforced: true
+
+    columns:
+      - name: injury_key
+        description: 'Unique Injury identifier'
+        data_type: varchar
+        constraints:
+          - type: not_null
+        tests:
+          - not_null
+
+      - name: injury_scd_id
+        data_type: varchar
+        description: "Unique record identifier"
+        constraints:
+          - type: not_null
+          - type: primary_key
+            name: pk_sdp_exinj02_injury_register
+        tests:
+          - not_null
+          - unique
+                    
+      - name: version
+        description: 'Version'
+        data_type: varchar
+      - name: worker_code
+        description: 'Worker Code'
+        data_type: varchar
+      - name: physician_code
+        description: 'Physician Code'
+        data_type: varchar
+      - name: injury_type_code
+        description: 'Injury Type Code'
+        data_type: varchar
+      - name: body_part
+        description: 'Body Part'
+        data_type: varchar
+      - name: cause
+        description: 'Cause'
+        data_type: varchar
+      - name: location_code
+        description: 'Location Code'
+        data_type: varchar
+      - name: injured_on
+        description: 'Injured On'
+        data_type: varchar
+      - name: treatment
+        description: 'Treatment'
+        data_type: varchar
+      - name: days_lost
+        description: 'Days Lost'
+        data_type: varchar
+      - name: outcome
+        description: 'Outcome'
+        data_type: varchar
+      - name: row_valid_from
+        data_type: timestamp
+      - name: row_valid_to
+        data_type: timestamp
+      - name: row_scd_id
+        data_type: varchar
+      - name: row_updated_at
+        data_type: timestamp
+      - name: row_processed_at
+        data_type: timestamp
+      - name: row_deleted_at
+        data_type: timestamp

@@ -1,0 +1,10 @@
+target/
+dbt_packages/
+logs/
+data/*.duckdb
+data/*.duckdb.wal
+# data/initial/*.duckdb is committed on purpose: the starting databases
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+package-lock.yml

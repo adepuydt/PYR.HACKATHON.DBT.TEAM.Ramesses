@@ -1,0 +1,62 @@
+name: pyr_adp_dgiz
+version: '0.1.0'
+config-version: 2
+require-dbt-version: ">=1.7.0"
+
+# This setting configures which "profile" dbt uses for this project.
+profile: 'pyr-profile'
+
+# These configurations specify where dbt should look for different types of files.
+# The `model-paths` config, for example, states that models in this project can be
+# found in the "models/" directory. You probably won't need to change these!
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"  # directory which will store compiled SQL files
+clean-targets:         # directories to be removed by `dbt clean`
+  - "target"
+  - "dbt_packages"
+
+vars:
+  "principal" : "PYR-AZU-DataProductOwner-DGIZ"
+  dummy_values: {
+      'string': "'_Invalid'",
+      'bigint': -999,
+      'int': -999,
+      'date': "'1900-01-01'",
+      'timestamp': "'1900-01-01 00:00:00'",
+      'double': -999,
+      'boolean': 'false'
+  }
+
+on-run-start:
+  - "create schema if not exists security"
+  - "create table if not exists security.policies (model varchar, policy_type varchar, column_name varchar, registered_at timestamp)"
+  - "delete from security.policies"
+  - "create or replace macro charindex(search_string, string_value) as instr(string_value, search_string)"
+
+snapshots:
+  +target_schema: silver
+
+seeds:
+  +schema: bronze
+
+# Configuring models
+# Full documentation: https://docs.getdbt.com/docs/configuring-models
+models:
+  pyr_adp_dgiz:
+    +on_schema_change: "append_new_columns"
+    +file_format: delta
+    raw:
+      +materialized: view
+      +schema: bronze
+    intermediate:
+      +materialized: incremental
+      +schema: silver
+    marts:
+      +materialized: incremental
+      +schema: gold

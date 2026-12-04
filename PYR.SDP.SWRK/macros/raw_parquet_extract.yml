@@ -1,0 +1,11 @@
+version: 2
+macros:
+  - name: raw_parquet_extract
+    description: "Extract the parquet file from the landing zone"
+    arguments:
+      - name: tablename
+        type: string
+        description: "Name of the table"
+      - name: fieldlist
+        type: list
+        description: "List of fields"

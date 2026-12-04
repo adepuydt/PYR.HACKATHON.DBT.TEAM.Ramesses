@@ -1,0 +1,39 @@
+version: 2
+
+sources:
+  - name: sdp_smer
+    database: pyr_sdp_smer
+    schema: gold
+    tables:
+      - name: sdp_block_delivery
+      - name: sdp_location
+      - name: sdp_hlp_block_delivery_division
+      - name: sdp_boat_trip
+      - name: sdp_quarry_tally
+      - name: sdp_tomb_inventory
+
+  - name: sdp_swrk
+    database: pyr_sdp_swrk
+    schema: gold
+    tables:
+      - name: sdp_person
+      - name: sdp_job
+      - name: sdp_division
+      - name: sdp_nome
+
+  - name: sdp_sgrn
+    database: pyr_sdp_sgrn
+    schema: gold
+    tables:
+      - name: sdp_exrtn01_ration_distribution
+      - name: sdp_exinj02_injury_register
+      - name: sdp_exabs03_absence
+      - name: sdp_ration_type
+      - name: sdp_injury_type
+      - name: sdp_absence_reason
+
+  - name: seed
+    database: pyr_adp_dgiz
+    schema: bronze
+    tables:
+      - name: masking_list

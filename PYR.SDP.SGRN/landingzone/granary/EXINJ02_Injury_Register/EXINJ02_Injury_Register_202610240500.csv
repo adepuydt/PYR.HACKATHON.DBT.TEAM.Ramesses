@@ -1,0 +1,61 @@
+Injury Id,Version,Worker,Physician,Injury Type,Body Part,Cause,Location,Injured On,Treatment,Days Lost,Outcome,Last Modified
+I001,2,W0109,W0004,CRUSH,hand,sledge accident,Q01,Y27-AKHET-2-13,amputation,48,permanent disability,19/04/2026 21:00
+I002,1,W0186,W0006,CUT,leg,copper saw,Q01,Y27-PERET-2-16,stitching,2,recovered,13/08/2026 21:00
+I003,1,W0155,W0006,FRACTURE,leg,sledge accident,CE02,Y27-PERET-4-09,splint,55,recovered,05/10/2026 21:00
+I004,1,W0108,W0006,STING,back,animal,Q01,Y27-AKHET-3-06,rest,1,recovered,05/05/2026 21:00
+I005,1,W0210,W0005,CRUSH,hand,sledge accident,CE05,Y27-PERET-4-05,amputation,90,permanent disability,01/10/2026 21:00
+I006,1,W0215,W0004,STING,foot,animal,CE05,Y27-PERET-2-11,rest,3,recovered,08/08/2026 21:00
+I007,1,W0219,W0004,STING,foot,animal,CE02,Y27-PERET-4-02,rest,1,recovered,28/09/2026 21:00
+I008,1,W0136,W0006,STING,arm,animal,CH04,Y27-AKHET-3-09,rest,3,recovered,08/05/2026 21:00
+I009,1,W0168,W0005,CUT,back,copper saw,CH04,Y27-PERET-2-09,stitching,3,recovered,06/08/2026 21:00
+I010,2,W0190,W0004,STING,hand,animal,Q01,Y27-AKHET-2-10,rest,2,recovered,16/04/2026 21:00
+I011,1,W0169,W0004,CRUSH,arm,sledge accident,CE02,Y27-PERET-2-12,amputation,95,permanent disability,09/08/2026 21:00
+I012,1,W0144,W0006,HEAT,hand,heat,CH04,Y27-AKHET-4-05,rest,4,recovered,03/06/2026 21:00
+I013,1,W0223,W0005,BURN,foot,bakery oven,CE05,Y27-AKHET-3-01,linen bandage with honey,5,recovered,30/04/2026 21:00
+I014,1,W0215,W0006,BURN,hand,bakery oven,CH02,Y27-PERET-2-02,linen bandage with honey,8,recovered,30/07/2026 21:00
+I015,1,W0116,W0004,CRUSH,hand,falling block,Q02,Y27-AKHET-2-13,amputation,69,permanent disability,12/04/2026 21:00
+I016,1,W0181,W0005,BURN,back,bakery oven,CH03,Y27-AKHET-3-01,linen bandage with honey,3,recovered,30/04/2026 21:00
+I017,1,W0126,W0004,STING,foot,animal,Q02,Y27-AKHET-4-20,rest,-2,recovered,18/06/2026 21:00
+I018,1,W0251,W0005,CUT,hand,chisel,CH03,Y27-AKHET-3-07,stitching,2,recovered,06/05/2026 21:00
+I019,2,W0131,W0005,STING,foot,animal,Q02,Y27-PERET-4-19,rest,2,recovered,22/10/2026 21:00
+I020,1,W0197,W0005,CRUSH,hand,sledge accident,Q01,Y27-PERET-1-27,amputation,83,permanent disability,25/07/2026 21:00
+I021,1,W0216,W0005,CRUSH,back,sledge accident,CE07,Y27-PERET-1-01,amputation,120,recovered,29/06/2026 21:00
+I022,1,W0192,W0005,CUT,leg,chisel,Q01,Y27-AKHET-3-05,stitching,3,recovered,04/05/2026 21:00
+I023,1,W0172,W0006,EYE,arm,stone chip,CH04,Y27-AKHET-4-30,eye salve,16,recovered,28/06/2026 21:00
+I024,1,W0155,W0004,CUT,back,copper saw,CE02,Y27-AKHET-2-28,stitching,2,recovered,27/04/2026 21:00
+I025,1,W0152,W0004,BURN,hand,bakery oven,CE05,Y27-AKHET-3-06,linen bandage with honey,1,recovered,05/05/2026 21:00
+I026,1,W0243,W0006,BURN,arm,bakery oven,CE07,Y27-AKHET-1-22,linen bandage with honey,3,recovered,22/03/2026 21:00
+I027,1,W0231,W0006,CRUSH,arm,sledge accident,CH04,Y27-PERET-4-14,amputation,84,permanent disability,10/10/2026 21:00
+I028,2,W0190,W0005,CUT,hand,copper saw,Q01,Y27-AKHET-1-08,stitching,3,recovered,15/03/2026 21:00
+I029,1,W0264,W0005,EYE,foot,stone chip,CH04,Y27-PERET-4-14,eye salve,12,recovered,10/10/2026 21:00
+I030,1,W0237,W0004,FRACTURE,arm,falling block,CE02,Y27-PERET-1-26,splint,48,recovered,24/07/2026 21:00
+I031,2,W0185,W0005,STING,back,animal,Q01,Y27-PERET-2-28,rest,1,recovered,01/09/2026 21:00
+I032,2,W0145,W0006,CUT,leg,chisel,CE05,Y27-AKHET-3-28,stitching,5,recovered,03/06/2026 21:00
+I033,2,W0135,W0004,HEAT,hand,heat,CE05,Y27-PERET-3-07,rest,2,recovered,10/09/2026 21:00
+I034,1,W0201,W0004,HEAT,hand,heat,Q03,Y27-PERET-4-15,rest,1,recovered,11/10/2026 21:00
+I035,1,W0143,W0005,HEAT,arm,heat,CE05,Y27-PERET-2-10,rest,3,recovered,07/08/2026 21:00
+I036,1,W0111,W0005,CRUSH,foot,sledge accident,Q01,Y27-AKHET-3-07,amputation,63,recovered,06/05/2026 21:00
+I037,2,W0194,W0004,BURN,foot,bakery oven,Q01,Y27-PERET-2-27,linen bandage with honey,7,recovered,31/08/2026 21:00
+I038,1,W0200,W0004,FRACTURE,back,falling block,Q01,Y27-AKHET-2-08,splint,48,recovered,07/04/2026 21:00
+I039,1,W0205,W0004,HEAT,leg,heat,Q03,Y27-AKHET-2-07,rest,1,recovered,06/04/2026 21:00
+I040,1,W0133,W0004,CRUSH,back,sledge accident,CH02,Y27-AKHET-2-03,amputation,83,permanent disability,02/04/2026 21:00
+I041,1,W0192,W0006,CRUSH,back,falling block,Q01,Y27-AKHET-3-30,amputation,89,recovered,29/05/2026 21:00
+I042,1,W0247,W0006,FRACTURE,foot,falling block,CH02,Y27-PERET-4-16,splint,36,recovered,12/10/2026 21:00
+I043,1,W0163,W0005,FRACTURE,arm,ramp collapse,CH03,Y27-PERET-4-03,splint,24,recovered,29/09/2026 21:00
+I044,1,W0219,W0005,STING,back,animal,CH02,Y27-PERET-1-02,rest,3,recovered,30/06/2026 21:00
+I045,2,W0211,W0005,EYE,hand,stone chip,CE05,Y27-AKHET-1-07,eye salve,14,recovered,14/03/2026 21:00
+I046,1,W0253,W0006,FRACTURE,leg,ramp collapse,CE05,Y27-PERET-2-30,splint,38,recovered,27/08/2026 21:00
+I047,1,W0264,W0005,FRACTURE,foot,ramp collapse,CH02,Y27-AKHET-2-22,splint,29,recovered,21/04/2026 21:00
+I048,1,W0147,W0004,FRACTURE,foot,falling block,CE07,Y27-PERET-2-22,splint,25,recovered,19/08/2026 21:00
+I049,1,W0193,W0004,BURN,hand,bakery oven,Q01,Y27-AKHET-3-27,linen bandage with honey,2,recovered,26/05/2026 21:00
+I050,1,W0166,W0004,FRACTURE,hand,ramp collapse,CH02,Y27-AKHET-2-01,splint,51,recovered,31/03/2026 21:00
+I051,2,W0223,W0005,CUT,leg,copper saw,CH04,Y27-AKHET-2-12,stitching,4,recovered,18/04/2026 21:00
+I052,1,W0235,W0005,STING,hand,animal,CH02,Y27-AKHET-3-03,rest,1,recovered,02/05/2026 21:00
+I053,1,W0135,W0005,STING,hand,animal,CE05,Y27-AKHET-3-21,rest,2,recovered,20/05/2026 21:00
+I054,1,W0118,W0004,BURN,back,bakery oven,Q02,Y27-AKHET-1-19,linen bandage with honey,4,recovered,19/03/2026 21:00
+I055,1,W0214,W0004,BURN,arm,bakery oven,CH04,Y27-PERET-1-23,linen bandage with honey,7,recovered,21/07/2026 21:00
+I056,1,W0230,W0005,HEAT,back,heat,CH04,Y27-PERET-4-18,rest,1,recovered,14/10/2026 21:00
+I057,1,W0135,W0006,EYE,foot,stone chip,CH02,Y27-PERET-3-12,eye salve,19,recovered,08/09/2026 21:00
+I058,1,W0233,W0004,FRACTURE,leg,sledge accident,CH03,Y27-PERET-1-26,splint,42,recovered,24/07/2026 21:00
+I059,1,W0103,W0004,FATAL,head,ramp collapse,CE05,Y27-PERET-2-01,,,died,29/07/2026 21:00
+I060,1,W0199,W0005,FATAL,back,falling block,CH04,Y27-PERET-3-22,,,died,18/09/2026 21:00

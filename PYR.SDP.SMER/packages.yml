@@ -1,0 +1,3 @@
+packages:
+  - local: ../packages/umicore_utils_mock
+  - local: ../packages/dbt_utils

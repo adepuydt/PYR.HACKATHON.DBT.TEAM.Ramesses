@@ -1,0 +1,69 @@
+version: 2
+models:
+  - name: sdp_job
+    config:
+      contract:
+        enforced: true
+
+    columns:
+      - name: job_id
+        description: 'Unique Job Id identifier'
+        data_type: varchar
+        constraints:
+          - type: not_null
+        tests:
+          - not_null
+
+      - name: job_scd_id
+        data_type: varchar
+        description: "Unique record identifier"
+        constraints:
+          - type: not_null
+          - type: primary_key
+            name: pk_sdp_job
+        tests:
+          - not_null
+          - unique
+                    
+      - name: user_code
+        description: 'User Code'
+        data_type: varchar
+      - name: job_start_date
+        description: 'Job Start Date'
+        data_type: date
+      - name: job_end_date
+        description: 'Job End Date'
+        data_type: date
+      - name: job_seq_num
+        description: 'Job Seq Num'
+        data_type: integer
+      - name: division_code
+        description: 'Division Code'
+        data_type: varchar
+      - name: employee_manager_id
+        description: 'Employee Manager Id'
+        data_type: varchar
+      - name: job_code
+        description: 'Job Code'
+        data_type: varchar
+      - name: employee_status_code
+        description: 'Employee Status Code'
+        data_type: varchar
+      - name: employment_type
+        description: 'Employment Type'
+        data_type: varchar
+      - name: employee_skill_level
+        description: 'Employee Skill Level'
+        data_type: varchar
+      - name: row_valid_from
+        data_type: timestamp
+      - name: row_valid_to
+        data_type: timestamp
+      - name: row_scd_id
+        data_type: varchar
+      - name: row_updated_at
+        data_type: timestamp
+      - name: row_processed_at
+        data_type: timestamp
+      - name: row_deleted_at
+        data_type: timestamp

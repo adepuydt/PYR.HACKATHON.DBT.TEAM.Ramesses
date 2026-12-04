@@ -1,0 +1,72 @@
+version: 2
+models:
+  - name: sdp_tomb_inventory
+    config:
+      contract:
+        enforced: true
+
+    columns:
+      - name: tomb_inventory_key
+        description: 'Unique Tomb Inventory identifier'
+        data_type: varchar
+        constraints:
+          - type: not_null
+        tests:
+          - not_null
+
+      - name: scd_id
+        data_type: varchar
+        description: "Unique record identifier"
+        constraints:
+          - type: not_null
+          - type: primary_key
+            name: pk_sdp_tomb_inventory
+        tests:
+          - not_null
+          - unique
+                    
+      - name: location_id
+        description: 'Location Id'
+        data_type: varchar
+      - name: grave_good_type
+        description: 'Grave Good Type'
+        data_type: varchar
+      - name: royal_person_id
+        description: 'Royal Person Id'
+        data_type: varchar
+      - name: placed_on
+        description: 'Placed On'
+        data_type: varchar
+      - name: item_count
+        description: 'Item Count'
+        data_type: varchar
+      - name: material_code
+        description: 'Material Code'
+        data_type: varchar
+      - name: value
+        description: 'Value'
+        data_type: varchar
+      - name: comment
+        description: 'Comment'
+        data_type: varchar
+      - name: is_deleted_ind
+        description: 'Is Deleted Indicator'
+        data_type: varchar
+      - name: date_created
+        description: 'Date Created'
+        data_type: varchar
+      - name: date_modified
+        description: 'Date Modified'
+        data_type: varchar
+      - name: row_valid_from
+        data_type: timestamp
+      - name: row_valid_to
+        data_type: timestamp
+      - name: row_scd_id
+        data_type: varchar
+      - name: row_updated_at
+        data_type: timestamp
+      - name: row_processed_at
+        data_type: timestamp
+      - name: row_deleted_at
+        data_type: timestamp

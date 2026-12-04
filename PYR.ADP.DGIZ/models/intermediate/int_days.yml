@@ -1,0 +1,18 @@
+version: 2
+
+unit_tests:
+  - name: int_days_parses_egyptian_date
+    description: "Y27-AKHET-1-08 is day 8 of the year, Y27-PERET-2-01 is day 151"
+    model: int_days
+    given:
+      - input: ref('raw_sdp_block_delivery')
+        rows:
+          - {delivered_on: Y27-AKHET-1-08, placed_on: Y27-PERET-2-01}
+      - input: ref('calendar_month')
+        rows:
+          - {season: AKHET, month_in_season: 1, season_order: 1}
+          - {season: PERET, month_in_season: 2, season_order: 2}
+    expect:
+      rows:
+        - {egyptian_date: Y27-AKHET-1-08, day_of_year: 8}
+        - {egyptian_date: Y27-PERET-2-01, day_of_year: 151}

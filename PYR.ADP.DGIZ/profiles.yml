@@ -1,0 +1,27 @@
+pyr-profile:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('PYR_DUCKDB_DIR', '../data') }}/pyr_adp_dgiz.duckdb"
+      schema: gold
+      threads: 4
+      attach:
+        - path: "{{ env_var('PYR_DUCKDB_DIR', '../data') }}/pyr_sdp_smer.duckdb"
+          alias: pyr_sdp_smer
+          read_only: true
+        - path: "{{ env_var('PYR_DUCKDB_DIR', '../data') }}/pyr_sdp_swrk.duckdb"
+          alias: pyr_sdp_swrk
+          read_only: true
+        - path: "{{ env_var('PYR_DUCKDB_DIR', '../data') }}/pyr_sdp_sgrn.duckdb"
+          alias: pyr_sdp_sgrn
+          read_only: true
+    prd:
+      type: databricks
+      host: "{{ env_var('DATABRICKS_HOST', '') }}"
+      http_path: "{{ env_var('DATABRICKS_HTTP_PATH', '') }}"
+      client_id: "{{ env_var('DATABRICKS_CLIENT_ID', '') }}"
+      client_secret: "{{ env_var('DATABRICKS_CLIENT_SECRET', '') }}"
+      catalog: pyr_adp_dgiz_prd
+      schema: gold
+      threads: 8

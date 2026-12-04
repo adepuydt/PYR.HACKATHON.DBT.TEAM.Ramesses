@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: dim_worker
+    description: "Workers"
+    columns:
+      - name: sk_dim_worker
+        tests:
+          - unique
+          - not_null
+      - name: worker_name
+        description: "Worker name"
+
+  - name: dim_location
+    description: "Locations"
+    columns:
+      - name: sk_dim_location
+        tests:
+          - unique
+
+  - name: dim_days
+    columns:
+      - name: sk_dim_days
+        tests:
+          - unique

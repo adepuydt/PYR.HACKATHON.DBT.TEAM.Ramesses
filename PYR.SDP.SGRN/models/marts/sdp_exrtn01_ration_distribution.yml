@@ -1,0 +1,60 @@
+version: 2
+models:
+  - name: sdp_exrtn01_ration_distribution
+    config:
+      contract:
+        enforced: true
+
+    columns:
+      - name: ration_line_key
+        description: 'Unique Ration Line identifier'
+        data_type: varchar
+        constraints:
+          - type: not_null
+        tests:
+          - not_null
+
+      - name: ration_line_scd_id
+        data_type: varchar
+        description: "Unique record identifier"
+        constraints:
+          - type: not_null
+          - type: primary_key
+            name: pk_sdp_exrtn01_ration_distribution
+        tests:
+          - not_null
+          - unique
+                    
+      - name: version
+        description: 'Version'
+        data_type: varchar
+      - name: worker_code
+        description: 'Worker Code'
+        data_type: varchar
+      - name: decade
+        description: 'Decade'
+        data_type: varchar
+      - name: ration_type_code
+        description: 'Ration Type Code'
+        data_type: varchar
+      - name: quantity
+        description: 'Quantity'
+        data_type: varchar
+      - name: issued_by_code
+        description: 'Issued By Code'
+        data_type: varchar
+      - name: is_deleted_ind
+        description: 'Is Deleted Indicator'
+        data_type: boolean
+      - name: row_valid_from
+        data_type: timestamp
+      - name: row_valid_to
+        data_type: timestamp
+      - name: row_scd_id
+        data_type: varchar
+      - name: row_updated_at
+        data_type: timestamp
+      - name: row_processed_at
+        data_type: timestamp
+      - name: row_deleted_at
+        data_type: timestamp

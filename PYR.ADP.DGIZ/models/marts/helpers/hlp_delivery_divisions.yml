@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: hlp_delivery_divisions
+    description: "Helper table between block deliveries and divisions (a delivery can be shared by several divisions)"
+    columns:
+      - name: block_delivery_key
+        tests:
+          - not_null
+      - name: division_code
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_division')
+              field: division_code

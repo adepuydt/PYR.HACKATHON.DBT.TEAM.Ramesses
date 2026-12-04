@@ -1,0 +1,54 @@
+version: 2
+models:
+  - name: sdp_division
+    config:
+      contract:
+        enforced: true
+
+    columns:
+      - name: division_code
+        description: 'Unique Division Code identifier'
+        data_type: varchar
+        constraints:
+          - type: not_null
+        tests:
+          - not_null
+
+      - name: division_scd_id
+        data_type: varchar
+        description: "Unique record identifier"
+        constraints:
+          - type: not_null
+          - type: primary_key
+            name: pk_sdp_division
+        tests:
+          - not_null
+          - unique
+                    
+      - name: division_name
+        description: 'Division Name'
+        data_type: varchar
+      - name: phyle_name
+        description: 'Phyle Name'
+        data_type: varchar
+      - name: gang_code
+        description: 'Gang Code'
+        data_type: varchar
+      - name: gang_name
+        description: 'Gang Name'
+        data_type: varchar
+      - name: crew_name
+        description: 'Crew Name'
+        data_type: varchar
+      - name: row_valid_from
+        data_type: timestamp
+      - name: row_valid_to
+        data_type: timestamp
+      - name: row_scd_id
+        data_type: varchar
+      - name: row_updated_at
+        data_type: timestamp
+      - name: row_processed_at
+        data_type: timestamp
+      - name: row_deleted_at
+        data_type: timestamp

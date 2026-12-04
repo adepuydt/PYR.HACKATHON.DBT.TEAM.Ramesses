@@ -1,0 +1,7 @@
+code,name,is_paid
+FEVER,Fever,true
+STING,Scorpion sting,true
+BREW,Brewing beer,false
+BURIAL,Family burial,true
+EYE,Eye disease,true
+FEAST,Feast day,true

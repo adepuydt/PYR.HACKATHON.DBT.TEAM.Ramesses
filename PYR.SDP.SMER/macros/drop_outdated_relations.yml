@@ -1,0 +1,4 @@
+version: 2
+macros:
+  - name: drop_outdated_relations
+    description: "Drop outdated relations"

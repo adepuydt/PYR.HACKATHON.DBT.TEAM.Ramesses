@@ -1,0 +1,9 @@
+code,name,severity_band,counts_for_ltir
+FRACTURE,Fracture,lost time,true
+CRUSH,Crush injury,lost time,true
+CUT,Cut,first aid,false
+BURN,Burn,first aid,false
+HEAT,Heat stroke,lost time,true
+STING,Scorpion sting,first aid,false
+EYE,Eye injury,lost time,true
+FATAL,Fatal injury,fatal,true

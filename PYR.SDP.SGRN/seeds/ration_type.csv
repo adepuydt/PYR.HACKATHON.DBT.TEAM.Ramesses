@@ -1,0 +1,6 @@
+code,name,unit,deben_per_unit,order
+BREAD,Bread,loaf,0.1,1
+BEER,Beer,jug,0.2,2
+ONION,Onions,bunch,0.05,3
+FISH,Dried fish,fish,0.3,4
+BEEF,Beef,portion,1.5,5

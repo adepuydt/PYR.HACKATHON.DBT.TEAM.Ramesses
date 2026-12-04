@@ -1,0 +1,15 @@
+kpi_target_key,kpi_name,organisation_unit,organisation_unit_type,period,kpi_target_value
+KT-001,Blocks delivered,PY05 - Great Pyramid,PYR,Y27 AKHET,44000
+KT-002,Blocks placed,PY05 - Great Pyramid,PYR,Y27 AKHET,42000
+KT-003,Blocks delivered,PY07 - Queen's Pyramid G1-b,PYR,Y27 AKHET,700
+KT-004,Injuries per 1000 worker-days,FK - Friends of Khufu,GANG,Y27 AKHET,2.0
+KT-005,Injuries per 1000 worker-days,DM - Drunkards of Menkaure,GANG,Y27 AKHET,2.0
+KT-006,Courses completed,P03 - Khufu,KINGDOM,Y27 AKHET,8
+KT-007,Courses completed,P02 - Sneferu,KINGDOM,Y27 AKHET,2
+KT-008,Blocks delivered,PY05 - Great Pyramid,PYR,Y27 PERET,44000
+KT-009,Blocks placed,PY05 - Great Pyramid,PYR,Y27 PERET,42000
+KT-010,Blocks delivered,PY07 - Queen's Pyramid G1-b,PYR,Y27 PERET,700
+KT-011,Injuries per 1000 worker-days,FK - Friends of Khufu,GANG,Y27 PERET,2.0
+KT-012,Injuries per 1000 worker-days,DM - Drunkards of Menkaure,GANG,Y27 PERET,2.0
+KT-013,Courses completed,P03 - Khufu,KINGDOM,Y27 PERET,8
+KT-014,Courses completed,P02 - Sneferu,KINGDOM,Y27 PERET,2

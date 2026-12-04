@@ -1,0 +1,7 @@
+pharaoh_id,name,greek_name,horus_name,dynasty,reign_start_bc,reign_end_bc,father_pharaoh_id,capital
+P01,Djoser,Tosorthros,Netjerikhet,3,2667,2648,,Memphis
+P02,Sneferu,Soris,Nebmaat,4,2613,2589,,Memphis
+P03,Khufu,Cheops,Medjedu,4,2589,2566,P02,Memphis
+P04,Djedefre,Ratoises,Kheper,4,2566,2558,P03,Memphis
+P05,Khafre,Chephren,Userib,4,2558,2532,P03,Memphis
+P06,Menkaure,Mycerinus,Kakhet,4,2532,2503,P05,Memphis

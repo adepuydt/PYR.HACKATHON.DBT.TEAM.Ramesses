@@ -1,0 +1,82 @@
+models:
+  - name: stg_block_delivery
+    config:
+      contract:
+        enforced: true
+
+    columns:
+    - name: block_delivery_key
+      description: "Block Delivery Key"
+      data_type: "varchar"
+      constraints:
+        - type: not_null
+      tests:
+        - not_null
+    - name: record_no
+      description: "Record No"
+      data_type: "varchar"
+    - name: date_created
+      description: "Date Created"
+      data_type: "timestamp"
+    - name: date_modified
+      description: "Date Modified"
+      data_type: "timestamp"
+    - name: is_deleted_ind
+      description: "Is Deleted Indicator"
+      data_type: "varchar"
+    - name: pyramid_id
+      description: "Pyramid Id"
+      data_type: "varchar"
+    - name: location_id
+      description: "Location Id"
+      data_type: "varchar"
+    - name: quarry_id
+      description: "Quarry Id"
+      data_type: "varchar"
+    - name: material_code
+      description: "Material Code"
+      data_type: "varchar"
+    - name: division_code
+      description: "Division Code"
+      data_type: "varchar"
+    - name: ledger_ref
+      description: "Ledger Ref"
+      data_type: "varchar"
+    - name: block_count
+      description: "Block Count"
+      data_type: "varchar"
+    - name: weight
+      description: "Weight"
+      data_type: "double"
+    - name: delivered_on
+      description: "Delivered On"
+      data_type: "varchar"
+    - name: placed_course
+      description: "Placed Course"
+      data_type: "varchar"
+    - name: placed_on
+      description: "Placed On"
+      data_type: "varchar"
+    - name: created_by_id
+      description: "Created By Id"
+      data_type: "varchar"
+    - name: scd_id
+      data_type: varchar
+      description: "SCD Id existing of PK + row_updated_at"
+      constraints: 
+        - type: not_null
+        - type: primary_key
+          name: pk_stg_block_delivery
+      tests:
+          - not_null
+          - unique
+    - name: row_valid_from
+      data_type: timestamp
+    - name: row_valid_to
+      data_type: timestamp
+    - name: row_scd_id
+      data_type: varchar
+    - name: row_updated_at
+      data_type: timestamp
+    - name: row_processed_at
+      data_type: timestamp
