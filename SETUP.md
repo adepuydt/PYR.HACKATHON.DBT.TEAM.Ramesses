@@ -8,7 +8,7 @@ Everything runs on your laptop: dbt with DuckDB, no Databricks connection and no
 | Tool | Version | Check |
 | --- | --- | --- |
 | Git | any recent | `git --version` |
-| Python | 3.11 or 3.12 (3.9 to 3.13 work) | `python --version` |
+| Python | 3.11 or 3.12; **not 3.14**, which dbt 1.10 doesn't support | `python --version`, or `py --list` on Windows |
 | A terminal | Git Bash or PowerShell on Windows, any shell on macOS / Linux | |
 | VS Code (optional) | with the Python and Jupyter extensions, for the notebook | |
 
@@ -30,6 +30,10 @@ From the repository folder:
 ```bash
 python -m venv .venv
 ```
+
+If `python --version` shows 3.13 or newer, create the environment with an older Python instead. On Windows:
+`py -3.11 -m venv .venv` (or `-3.12`); `py --list` shows the versions you have. If you have none, install
+Python 3.12 from python.org first.
 
 Install the packages with the Python of the virtual environment, so they cannot end up anywhere else:
 
@@ -138,6 +142,7 @@ bash run_all.sh
 | `ModuleNotFoundError: No module named 'duckdb'` | The packages went to another Python | Install with the venv's Python (step 3) |
 | `Could not set lock on file ... .duckdb` | The notebook, `query.py` or a SQL client still has the database open | Close it, build again |
 | `IO Error: Trying to read a database file with version number ...` | Your DuckDB is older than the one that wrote `data/initial/` | `python -m pip install -r requirements.txt` again |
+| `mashumaro.exceptions.UnserializableField: Field "schema" ...` | The venv uses Python 3.14 | Delete `.venv` and create it with Python 3.11 or 3.12 (step 3) |
 | `$'\r': command not found` | `run_all.sh` got Windows line endings | `git config core.autocrlf input`, then `git rm --cached -r . && git reset --hard` |
 | `No virtual environment found` | `.venv` missing or in another folder | Create it in the repository folder (step 3) |
 | SSL or certificate errors during `pip install` or `dbt deps` | Company proxy | `pip-system-certs` (step 3) |

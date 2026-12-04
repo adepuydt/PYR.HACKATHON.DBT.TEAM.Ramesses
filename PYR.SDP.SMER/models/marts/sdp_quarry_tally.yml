@@ -31,13 +31,13 @@ models:
       - name: division_code
         description: 'Division Code'
         data_type: varchar
-      - name: day
+      - name: Day
         description: 'Day'
         data_type: varchar
-      - name: blocks_cut
+      - name: Blocks_Cut
         description: 'Blocks Cut'
         data_type: varchar
-      - name: blocks_broken
+      - name: BLOCKS_BROKEN
         description: 'Blocks Broken'
         data_type: varchar
       - name: is_deleted_ind

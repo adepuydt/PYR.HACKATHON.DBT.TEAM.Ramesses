@@ -10,9 +10,9 @@ select scd_id
   , quarry_tally_key
   , quarry_id
   , division_code
-  , day
-  , blocks_cut
-  , blocks_broken
+  , Day
+  , Blocks_Cut
+  , BLOCKS_BROKEN
   , is_deleted_ind
   , date_created
   , date_modified
