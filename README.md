@@ -16,7 +16,7 @@ analytical product attaches the three source databases read-only, the way Databr
 
 ## Setup and build
 
-Tested with dbt-core 1.8.
+Tested with dbt-core 1.10.19.
 
 New here? Follow [SETUP.md](SETUP.md): Python, the virtual environment, the build and troubleshooting.
 
